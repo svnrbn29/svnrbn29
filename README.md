@@ -1,74 +1,76 @@
-# Hi, I'm Ibna Sina Munzurul Haque 👋
+Hi, I'm Ibna Sina Munzurul Haque 👋
 
-### Finance & Accounting Professional | CA-CC (Professional Level, ICAB)
+Accounts & Finance | Financial Reporting | FP&A | Internal Audit | CA-CC (ICAB)
 
-I am an accounting and finance professional with experience across financial reporting, accounting operations, statutory and internal audit, financial controls, and business compliance.
+I am an Accounts & Finance professional with experience in financial reporting, accounting operations, statutory and fund audits, internal controls, and business compliance.
 
-Currently, I work as an **Assistant Manager – Accounts & Finance at Bruvana Beverage Ltd.** I am interested in using financial analysis, technology, and process improvement to support better business decisions.
+I currently work as an Assistant Manager, Accounts & Finance at Bruvana Beverage Ltd. I enjoy turning accounting data into useful management information and improving finance processes through sound controls, practical analysis, and technology.
 
-## Professional Interests
+What I Work On
 
-- Financial Planning & Analysis (FP&A)
-- Financial reporting and management accounting
-- Budgeting, forecasting, and variance analysis
-- Internal audit, risk assessment, and internal controls
-- Working capital, cash flow, and performance analysis
+- Financial accounting, month-end closing, and financial reporting
+- Budgeting, forecasting, and budget-versus-actual analysis
+- Cash flow, working capital, and receivables/payables monitoring
+- Internal audit, risk assessment, and internal control improvement
+- Manufacturing accounting and inventory-related processes
+- Bangladesh income tax, VAT, and withholding tax compliance
 - Accounting systems and process improvement
-- Bangladesh income tax, VAT, and regulatory compliance
 
-## Skills & Tools
+Skills & Tools
 
-**Accounting & Finance**
+Finance & Accounting
+
 - General ledger, accounts payable, and accounts receivable
-- Bank reconciliation and month-end closing
-- Financial statements and management reporting
+- Bank reconciliation and financial statement preparation
+- Management reporting and variance analysis
 - Cash flow monitoring and working capital analysis
-- Budgeting and financial analysis
-- Audit documentation and internal controls
+- Audit planning, documentation, and control testing
 
-**Tools**
+Systems & Analytics
+
 - Microsoft Excel
 - QuickBooks Desktop Enterprise and QuickBooks Online
 - Tally Prime / Tally ERP
 
-**Professional Knowledge**
-- IFRS / IAS
-- International Standards on Auditing (ISA)
+Standards & Regulatory Knowledge
+
+- IFRS / IAS and International Standards on Auditing (ISA)
 - Bangladesh Income Tax Act, 2023
 - VAT and Supplementary Duty Act, 2012
 
-## Professional Experience
+Professional Experience
 
-- **Bruvana Beverage Ltd.** — Assistant Manager, Accounts & Finance
-- **JXZ Accounting & Taxation Group** — Assistant Manager
-- **Hossain Mumlook & Co.** — Audit Associate
+- Bruvana Beverage Ltd. — Assistant Manager, Accounts & Finance
+- JXZ Accounting & Taxation Group — Assistant Manager
+- Hossain Mumlook & Co. — Audit Associate
 
-Experience includes audit and finance work across manufacturing, FMCG, trading, financial services, and other business sectors.
+My experience includes audit and finance assignments across manufacturing, FMCG, trading, financial services, and other business sectors.
 
-## Education & Professional Qualification
+Education & Professional Qualification
 
-- **CA-CC, Professional Level (Ongoing)** — The Institute of Chartered Accountants of Bangladesh (ICAB)
-- **M.Sc. in Mathematics** — University of Rajshahi
-- **B.Sc. (Honours) in Mathematics** — University of Rajshahi
+- CA-CC, Professional Level (Ongoing) — The Institute of Chartered Accountants of Bangladesh (ICAB)
+- M.Sc. in Mathematics — University of Rajshahi
+- B.Sc. (Honours) in Mathematics — University of Rajshahi
 
-## Portfolio Projects
+Finance Portfolio
 
-I am building practical projects to demonstrate finance, accounting, and analytical skills:
+I am developing practical projects to demonstrate my capabilities:
 
-1. Financial Reporting Dashboard
+1. Financial Reporting & KPI Dashboard
 2. Budget vs. Actual Analysis
-3. Cash Flow Forecasting Model
-4. Accounts Receivable & Payable Aging Tracker
-5. Internal Audit Risk Assessment Toolkit
-6. Bangladesh VAT and Withholding Tax Calculation Examples
+3. Rolling Cash Flow Forecast
+4. Accounts Receivable & Payable Aging Analysis
+5. Internal Audit Risk Assessment Matrix
+6. Bangladesh VAT and Withholding Tax Working Examples
+7. Manufacturing Cost and Inventory Analysis
 
-*Projects will use illustrative or anonymized data and will not contain confidential employer or client information.*
+All portfolio examples will use illustrative or anonymized data. No confidential employer, supplier, customer, or client information will be published.
 
-## Let's Connect
+Connect
 
-- **GitHub:** [github.com/svnrbn29](https://github.com/svnrbn29)
-- **Location:** Bangladesh
+- GitHub: "github.com/svnrbn29" (https://github.com/svnrbn29)
+- Location: Bangladesh
 
 ---
 
-*Continuous learning. Financial discipline. Data-driven decisions.*
+Financial discipline. Strong controls. Data-driven decisions.
